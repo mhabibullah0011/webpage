@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        padding: 0px;
+        margin: 0px;
+        box-sizing: border-box;
+    }
+
+    .header {
+        background-color: aqua;
+        width: 100%;
+        height: 40px;
+    }
+
+    .section1 {
+
+        width: 32%;
+        height: 40px;
+        float: left;
+    }
+
+    .section1 .aside1 {
+        float: left;
+    }
+
+    .section1 .aside2 {
+        float: left;
+        padding-top: 10px;
+    }
+
+    .address_img {
+        width: 30px;
+        height: 30px;
+        border-radius: 100px;
+        margin-top: 5px;
+        margin-left: 5px;
+        padding-left: 70px;
+    }
+
+    .section2 {
+
+        width: 32%;
+        height: 40px;
+        float: left;
+    }
+
+    .section2 .aside1 {
+        float: left;
+    }
+
+    .section2 .aside2 {
+        float: left;
+        padding-top: 10px;
+    }
+
+
+    .mail_img {
+        width: 30px;
+        height: 30px;
+        border-radius: 100px;
+        margin-top: 5px;
+        margin-left: 5px;
+    }
+
+    .section3 {
+
+        width: 36%;
+        height: 40px;
+        float: left;
+    }
+
+    .section3 .aside1 {
+        float: left;
+    }
+
+    .section3 .aside2 {
+        float: left;
+        padding-top: 10px;
+    }
+
+
+
+    .phone_img {
+        width: 30px;
+        height: 30px;
+        border-radius: 100px;
+        margin-top: 5px;
+        margin-left: 5px;
+    }
+
+    .header2 {
+        background-color: white;
+        width: 100%;
+        height: 80px;
+
+    }
+
+    .section4 {
+        width: 50%;
+        height: 80px;
+        float: left;
+    }
+
+    .section4 .aside1 {
+        padding-left: 100px;
+        padding-top: 20px;
+    }
+
+    .section5 {
+        width: 50%;
+        height: 80px;
+        float: left;
+    }
+
+    .section5 .aside2 {
+        padding-top: 40px;
+        padding-left: 60px;
+    }
+
+    a {
+        padding-left: 30px;
+        text-decoration: none;
+        color: black;
+    }
+
+    .main1 {
+        background-color: burlywood;
+        width: 100%;
+        height: 700px;
+    }
+
+    .main1 .back_img {
+        background-image: url("main1.jpeg");
+        width: 100%;
+        height: 700px;
+        background-size: cover;
+        text-align: center;
+        padding-top: 15%;
+        font-size: 40px;
+        color: white;
+
+        button {
+            padding: 20px;
+            font-size: 20px;
+            border-radius: 30px;
+            background-color: orange;
+            border: none;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+    }
+
+    .main2 {
+        background-color: orange;
+        width: 100%;
+        height: 300px;
+    }
+
+    .box1 {
+        background-color: aqua;
+        width: 25%;
+        height: 300px;
+        float: right;
+    }
+
+    .main2 .box1 .logo1 {
+
+        background-color: orange;
+        width: 100px;
+        height: 100px;
+        border-radius: 50px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: -50px;
+    }
+
+    .main2 .box1 .logo1 .logo4pic {
+        width: 100px;
+        height: 100px;
+        border-radius: 50px;
+    }
+
+    .box2 {
+        background-color: rgb(115, 0, 255);
+        width: 25%;
+        height: 300px;
+        float: right;
+    }
+
+    .main2 .box2 .logo2 {
+        background-color: orange;
+        width: 100px;
+        height: 100px;
+        border-radius: 50px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: -50px;
+    }
+
+    .main2 .box2 .logo2 .logo3pic {
+        width: 100px;
+        height: 100px;
+        border-radius: 50px;
+    }
+
+    .box3 {
+        background-color: rgb(160, 209, 129);
+        width: 25%;
+        height: 300px;
+        float: right;
+    }
+
+    .main2 .box3 .logo3 {
+        background-color: orange;
+        width: 100px;
+        height: 100px;
+        border-radius: 50px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: -50px;
+    }
+
+    .main2 .box3 .logo3 .logo2pic {
+        width: 100px;
+        height: 100px;
+        border-radius: 50px;
+    }
+
+    .box4 {
+        background-color: rgb(255, 89, 0);
+        width: 25%;
+        height: 300px;
+        float: right;
+    }
+
+    .main2 .box4 .logo4 {
+        background-color: orange;
+        width: 100px;
+        height: 100px;
+        border-radius: 50px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: -50px;
+    }
+
+    .main2 .box4 .logo4 .logo1pic {
+        width: 100px;
+        height: 100px;
+        border-radius: 50px;
+    }
+
+    .center1234 {
+        text-align: center;
+        padding-top: 20px;
+        color: white;
+    }
+
+    .paragraph1234 {
+        text-align: center;
+        padding: 10px;
+        font-size: 25px;
+        color: white;
+    }
+
+    .main3 {
+        background-color: rgb(255, 0, 8);
+        width: 100%;
+        height: 500px;
+    }
+
+    .b1 {
+        background-color: rgb(248, 248, 248);
+        width: 70%;
+        height: 700px;
+        float: left;
+
+    }
+
+    .heading {
+
+
+        width: 90%;
+        height: 100px;
+        margin-left: auto;
+        margin-right: auto;
+
+    }
+
+    .heading .paragraph1 {
+        padding: 5px;
+        font-size: 20px;
+        color: gray;
+
+    }
+
+    .box5 {
+        background-color: rgb(50, 26, 45);
+        width: 45%;
+        height: 200px;
+        float: left;
+        margin-left: 30px;
+        margin-right: 20px;
+    }
+
+    .box5 .logo1 {
+
+        background-color: orange;
+        width: 70px;
+        height: 70px;
+        border-radius: 50px;
+        margin-top: 20px;
+          float: left;
+    }
+    .b1 .box5 .logo1 .b1_logo1pic {
+        width: 70px;
+        height: 70px;
+        border-radius: 50px;
+    }
+
+    .box6 {
+        background-color: rgb(142, 122, 215);
+        width: 45%;
+        height: 200px;
+        float: left;
+
+
+    }
+
+    .box6 .logo2 {
+
+        background-color: orange;
+        width: 70px;
+        height: 70px;
+        border-radius: 50px;
+        margin-top: 20px;
+          float: left;
+    }
+    .b1 .box6 .logo2 .b1_logo2pic {
+        width: 70px;
+        height: 70px;
+        border-radius: 50px;
+    }
+
+    .box7 {
+        background-color: rgb(18, 27, 2);
+        width: 45%;
+        height: 200px;
+        float: left;
+        margin-left: 30px;
+        margin-right: 20px;
+
+    }
+
+    .box7 .logo3 {
+
+        background-color: orange;
+        width: 70px;
+        height: 70px;
+        border-radius: 50px;
+        margin-top: 20px;
+          float: left;
+    }
+    .b1 .box7 .logo3 .b1_logo3pic {
+        width: 70px;
+        height: 70px;
+        border-radius: 50px;
+    }
+
+    .box8 {
+        background-color: rgb(104, 80, 67);
+        width: 45%;
+        height: 200px;
+        float: left;
+
+    }
+
+    .box8 .logo4 {
+
+        background-color: orange;
+        width: 70px;
+        height: 70px;
+        border-radius: 50px;
+        margin-top: 20px;
+          float: left;
+    }
+
+    .b1 .box8 .logo4 .b1_logo4pic {
+        width: 70px;
+        height: 70px;
+        border-radius: 50px;
+    }
+
+    .box9 {
+        background-color: rgb(52, 128, 44);
+        width: 45%;
+        height: 200px;
+        float: left;
+        margin-left: 30px;
+        margin-right: 20px;
+
+    }
+
+    .box9 .logo5 {
+
+        background-color: orange;
+        width: 70px;
+        height: 70px;
+        border-radius: 50px;
+        margin-top: 20px;
+          float: left;
+    }
+    .b1 .box9 .logo5 .b1_logo5pic {
+        width: 70px;
+        height: 70px;
+        border-radius: 50px;
+    }
+
+    .box10 {
+       
+        width: 45%;
+        height: 200px;
+        float: left;
+    }
+
+    .box10 .logo6 {
+
+        background-color: orange;
+        width: 70px;
+        height: 70px;
+        border-radius: 50px;
+        margin-top: 20px;
+        float: left;
+    }
+    .b1 .box10 .logo6 .b1_logo6pic {
+        width: 70px;
+        height: 70px;
+        border-radius: 50px;
+    }
+    .b1 .h4_p {
+     
+        margin-left: 80px;
+        font-size: 20px;
+        padding-top: 30px;
+        color: gray;
+    }
+
+    .b2 {
+        background-color: rgb(201, 202, 216);
+        width: 30%;
+        height: 700px;
+        float: left;
+    }
+
+    .main4 {
+        background-color: rgb(167, 177, 24);
+        width: 100%;
+        height: 500px;
+    }
+
+    .main5 {
+        background-color: rgb(200, 213, 15);
+        width: 100%;
+        height: 200px;
+        padding-top: 100px;
+    }
+
+    .heading2 {
+        background-color: brown;
+        width: 50%;
+        height: 100px;
+        margin-right: auto;
+        margin-left: auto;
+
+    }
+
+    .main6 {
+        background-color: rgb(15, 180, 213);
+        width: 100%;
+        height: 300px;
+    }
+
+    .box11 {
+        background-color: black;
+        width: 25%;
+        height: 300px;
+        float: right;
+    }
+
+    .box12 {
+        background-color: rgb(28, 141, 79);
+        width: 25%;
+        height: 300px;
+        float: right;
+    }
+
+    .box13 {
+        background-color: rgb(111, 18, 154);
+        width: 25%;
+        height: 300px;
+        float: right;
+    }
+
+    .box14 {
+        background-color: rgb(12, 17, 114);
+        width: 25%;
+        height: 300px;
+        float: right;
+    }
+
+    .main7 {
+        background-color: rgb(213, 97, 15);
+        width: 100%;
+        height: 200px;
+        padding-top: 100px;
+    }
+
+    .heading3 {
+        background-color: brown;
+        width: 50%;
+        height: 100px;
+        margin-right: auto;
+        margin-left: auto;
+
+
+    }
+
+    .main8 {
+        background-color: rgb(15, 213, 150);
+        width: 70%;
+        height: 300px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .box15 {
+        background-color: black;
+        width: 50%;
+        height: 300px;
+        float: right;
+    }
+
+    .box16 {
+        background-color: rgb(28, 141, 79);
+        width: 50%;
+        height: 300px;
+        float: right;
+    }
+
+    .box17 {
+        background-color: rgb(111, 18, 154);
+        width: 50%;
+        height: 300px;
+        float: right;
+    }
+
+    .box18 {
+        background-color: rgb(12, 17, 114);
+        width: 50%;
+        height: 300px;
+        float: right;
+    }
+
+    .main9 {
+        background-color: rgb(140, 0, 255);
+        width: 100%;
+        height: 300px;
+        clear: both;
+        padding-top: 100px;
+    }
+
+    .heading4 {
+        background-color: blue;
+        width: 100%;
+        height: 100px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .box19 {
+        background-color: rgb(12, 114, 73);
+        width: 50%;
+        height: 300px;
+        float: right;
+    }
+
+    .box20 {
+        background-color: rgb(114, 107, 12);
+        width: 50%;
+        height: 300px;
+        float: right;
+    }
+
+    .box21 {
+        background-color: rgb(114, 12, 83);
+        width: 50%;
+        height: 300px;
+        float: right;
+    }
+
+    .box22 {
+        background-color: rgb(114, 27, 12);
+        width: 50%;
+        height: 300px;
+        float: right;
+    }
+</style>
+
+<body>
+    <div class="header">
+        <div class="section1">
+
+            <div class="aside1">
+                <img class="address_img" src="address.png" alt="address">
+            </div>
+            <div class="aside2">
+                <h5 class="address_text">198 West 21th Street, New York</h5>
+            </div>
+
+
+
+        </div>
+        <div class="section2">
+
+            <div class="aside1">
+                <img class="mail_img" src="mail.png" alt="mail">
+            </div>
+            <div class="aside2">
+                <h5 class="mail_text">youremail@email.com</h5>
+            </div>
+
+
+
+        </div>
+        <div class="section3">
+
+            <div class="aside1">
+                <img class="phone_img" src="phone.png" alt="phone">
+            </div>
+            <div class="aside2">
+                <h5 class="phone_text">+ 1235 2355 98</h5>
+            </div>
+
+        </div>
+    </div>
+    <div class="header2">
+
+        <div class="section4">
+            <div class="aside1">
+                <h1>Kiddos</h1>
+            </div>
+
+        </div>
+
+        <div class="section5">
+
+            <div class="aside2">
+                <a href="">Home</a>
+                <a href="">About</a>
+                <a href="">Teacher</a>
+                <a href="">Courses</a>
+                <a href="">Pricing</a>
+                <a href="">Blog</a>
+                <a href="">Contact</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="main1">
+        <div class="back_img">
+            <h1> <b>kids Are The Best <br> Explorers In The World </b> </h1>
+            <button>Read More</button>
+        </div>
+
+    </div>
+
+    <div class="main2">
+        <div class="box1">
+            <div class="logo1">
+                <img class="logo4pic" src="main2_logo4.png" alt="">
+            </div>
+            <h2 class="center1234"> Certification</h2>
+            <p class="paragraph1234">Even the all-powerful Pointing has no control about the blind texts it is an almost
+                unorthographic.</p>
+
+        </div>
+        <div class="box2">
+            <div class="logo2">
+                <img class="logo3pic" src="main2_logo3.png" alt="">
+            </div>
+            <h2 class="center1234"> Book & Library</h2>
+            <p class="paragraph1234">Even the all-powerful Pointing has no control about the blind texts it is an almost
+                unorthographic.</p>
+
+
+        </div>
+        <div class="box3">
+            <div class="logo3">
+                <img class="logo2pic" src="main2_logo2.png" alt="">
+            </div>
+            <h2 class="center1234">Special Education</h2>
+            <p class="paragraph1234">Even the all-powerful Pointing has no control about the blind texts it is an almost
+                unorthographic.</p>
+
+
+        </div>
+        <div class="box4">
+            <div class="logo4">
+                <img class="logo1pic" src="main2_logo1.png" alt="">
+            </div>
+            <h2 class="center1234"> Certified Teachers</h2>
+            <p class="paragraph1234">Even the all-powerful Pointing has no control about the blind texts it is an almost
+                unorthographic.</p>
+
+
+        </div>
+    </div>
+    <div class="main3">
+
+        <div class="b1">
+
+            <div class="heading">
+                <h1>What We Offer</h1>
+                <p class="paragraph1">On her way she met a copy. The copy warned the Little Blind Text, that where it
+                    came from it would have been rewritten a thousand times and everything that was left from its origin
+                    would be the word.</p>
+
+            </div>
+
+            <div class="box5">
+                <div class="logo1">
+                    <img class="b1_logo1pic" src="b1_logo1.png" alt="">
+
+                </div>
+                <div class="h4_p">
+                    <h4>Safety First</h4>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia.</p>
+                </div>
+
+            </div>
+
+            <div class="box6">
+                <div class="logo2">
+                    <img class="b1_logo2pic" src="b1_logo2.png" alt="">
+
+                </div>
+                <div class="h4_p">
+                    <h4>Regular Classes</h4>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia.</p>
+                </div>
+
+            </div>
+
+            <div class="box7">
+                <div class="logo3">
+                    <img class="b1_logo3pic" src="b1_logo3.png" alt="">
+
+                </div>
+                <div class="h4_p">
+                    <h4>Certified Teachers</h4>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia.</p>
+                </div>
+
+            </div>
+
+            <div class="box8">
+                <div class="logo4">
+                    <img class="b1_logo4pic" src="b1_logo4.jpeg" alt="">
+
+                </div>
+                <div class="h4_p">
+                    <h4>Sufficient Classrooms</h4>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia.</p>
+                </div>
+            </div>
+
+            <div class="box9">
+                <div class="logo5">
+                    <img class="b1_logo5pic" src="b1_logo5.jpeg" alt="">
+
+                </div>
+                <div class="h4_p">
+                    <h4>Creative Lessons</h4>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia.</p>
+                </div>
+            </div>
+
+            <div class="box10">
+                <div class="logo6">
+                    <img class="b1_logo6pic" src="b1_logo6.png" alt="">
+
+                </div>
+                <div class="h4_p">
+                    <h4>Sports Facilities</h4>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="b2">
+
+        </div>
+
+    </div>
+
+    <div class="main4">
+
+    </div>
+
+    <div class="main5">
+        <div class="heading2">
+
+        </div>
+    </div>
+
+    <div class="main6">
+        <div class="box11">
+
+        </div>
+
+        <div class="box12">
+
+        </div>
+
+
+        <div class="box13">
+
+        </div>
+
+
+        <div class="box14">
+
+        </div>
+
+    </div>
+
+    <div class="main7">
+
+        <div class="heading3">
+
+        </div>
+
+    </div>
+
+    <div class="main8">
+
+        <div class="box15">
+
+        </div>
+
+        <div class="box16">
+
+        </div>
+
+
+        <div class="box17">
+
+        </div>
+
+
+        <div class="box18">
+
+        </div>
+
+    </div>
+
+    <div class="main9">
+        <div class="heading4">
+
+        </div>
+        <div class="box19">
+
+        </div>
+        <div class="box20">
+
+        </div>
+        <div class="box21">
+
+        </div>
+        <div class="box22">
+
+        </div>
+    </div>
+
+</body>
+
+</html>
